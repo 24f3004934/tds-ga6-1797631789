@@ -1,1 +1,3 @@
-# tds-ga6-1797631789
+# TDS GA6 Chart
+
+Automated script to fetch and submit chart values.
